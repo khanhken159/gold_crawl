@@ -1,0 +1,299 @@
+date,brand,gold_type,product,buy_avg_million_vnd,sell_avg_million_vnd,spread_avg_million_vnd,records_used,first_time,last_time,source_url
+2026-04-01,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,172.912,176.098,3.186,140,00:01:40,23:51:25,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-01
+2026-04-01,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,172.291,175.291,3,140,00:01:40,23:51:25,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-01
+2026-04-01,DOJI,Vang mieng,SJC,173.092,176.092,3,144,00:00:57,23:50:53,https://giavang.tv/gia-vang/doji/lich-su/2026-04-01
+2026-04-01,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,173.092,176.092,3,144,00:00:57,23:50:53,https://giavang.tv/gia-vang/doji/lich-su/2026-04-01
+2026-04-01,PNJ,Vang mieng,Vàng miếng SJC 999.9,173.224,176.224,3,144,00:01:14,23:51:04,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-01
+2026-04-01,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,173.224,176.224,3,144,00:01:14,23:51:04,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-01
+2026-04-01,Phu Quy,Vang mieng,Vàng miếng SJC,173.142,176.142,3,144,00:02:28,23:51:59,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-01
+2026-04-01,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,172.97,175.97,3,144,00:02:28,23:51:59,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-01
+2026-04-01,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",173.167,176.167,3,1728,00:00:27,23:50:28,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-01
+2026-04-01,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",172.955,175.955,3,144,00:00:27,23:50:28,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-01
+2026-04-02,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,171.522,175.048,3.526,147,00:01:23,23:50:55,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-02
+2026-04-02,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,170.924,173.924,3,147,00:01:23,23:50:55,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-02
+2026-04-02,DOJI,Vang mieng,SJC,171.777,175.083,3.306,145,00:00:48,23:30:17,https://giavang.tv/gia-vang/doji/lich-su/2026-04-02
+2026-04-02,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,171.777,175.083,3.306,145,00:00:48,23:30:17,https://giavang.tv/gia-vang/doji/lich-su/2026-04-02
+2026-04-02,PNJ,Vang mieng,Vàng miếng SJC 999.9,171.79,175.114,3.324,147,00:00:59,23:50:32,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-02
+2026-04-02,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,171.598,174.843,3.245,147,00:00:59,23:50:32,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-02
+2026-04-02,Phu Quy,Vang mieng,Vàng miếng SJC,171.759,175.078,3.319,147,00:02:06,23:51:30,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-02
+2026-04-02,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,171.597,174.716,3.119,147,00:02:06,23:51:30,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-02
+2026-04-02,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",171.743,175.068,3.325,1776,00:00:23,23:59:50,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-02
+2026-04-02,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",171.528,174.856,3.328,148,00:00:23,23:59:50,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-02
+2026-04-03,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,170.538,174.115,3.577,143,00:00:51,23:55:49,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-03
+2026-04-03,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,169.231,172.231,3,143,00:00:51,23:55:49,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-03
+2026-04-03,DOJI,Vang mieng,SJC,171,174.5,3.5,87,09:20:19,23:55:22,https://giavang.tv/gia-vang/doji/lich-su/2026-04-03
+2026-04-03,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,171,174.5,3.5,87,09:20:19,23:55:22,https://giavang.tv/gia-vang/doji/lich-su/2026-04-03
+2026-04-03,PNJ,Vang mieng,Vàng miếng SJC 999.9,170.644,174.144,3.5,146,00:00:34,23:55:31,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-03
+2026-04-03,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,169.474,172.974,3.5,146,00:00:34,23:55:31,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-03
+2026-04-03,Phu Quy,Vang mieng,Vàng miếng SJC,170.651,174.151,3.5,146,00:01:24,23:56:22,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-03
+2026-04-03,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,170.581,173.651,3.07,146,00:01:24,23:56:22,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-03
+2026-04-03,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",170.655,174.155,3.5,1740,00:09:58,23:54:55,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-03
+2026-04-03,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",170.455,173.955,3.5,145,00:09:58,23:54:55,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-03
+2026-04-04,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,171,174.5,3.5,162,00:05:53,23:55:17,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-04
+2026-04-04,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,169.5,172.5,3,162,00:05:53,23:55:17,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-04
+2026-04-04,DOJI,Vang mieng,SJC,171,174.5,3.5,167,00:05:18,23:59:49,https://giavang.tv/gia-vang/doji/lich-su/2026-04-04
+2026-04-04,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,171,174.5,3.5,167,00:05:18,23:59:49,https://giavang.tv/gia-vang/doji/lich-su/2026-04-04
+2026-04-04,PNJ,Vang mieng,Vàng miếng SJC 999.9,171,174.5,3.5,167,00:05:26,23:59:59,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-04
+2026-04-04,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,169.4,172.9,3.5,167,00:05:26,23:59:59,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-04
+2026-04-04,Phu Quy,Vang mieng,Vàng miếng SJC,171,174.5,3.5,165,00:06:26,23:55:38,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-04
+2026-04-04,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,171,174,3,165,00:06:26,23:55:38,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-04
+2026-04-04,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",171.347,174.5,3.153,2004,00:04:57,23:59:32,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-04
+2026-04-04,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",171.147,174.3,3.153,167,00:04:57,23:59:32,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-04
+2026-04-05,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,171,174.5,3.5,218,00:00:11,23:50:16,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-05
+2026-04-05,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,169.5,172.5,3,218,00:00:11,23:50:16,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-05
+2026-04-05,DOJI,Vang mieng,SJC,171,174.5,3.5,236,00:04:49,23:59:46,https://giavang.tv/gia-vang/doji/lich-su/2026-04-05
+2026-04-05,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,171,174.5,3.5,236,00:04:49,23:59:46,https://giavang.tv/gia-vang/doji/lich-su/2026-04-05
+2026-04-05,PNJ,Vang mieng,Vàng miếng SJC 999.9,171,174.5,3.5,235,00:04:58,23:59:58,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-05
+2026-04-05,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,169.4,172.9,3.5,235,00:04:58,23:59:58,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-05
+2026-04-05,Phu Quy,Vang mieng,Vàng miếng SJC,171,174.5,3.5,236,00:00:30,23:55:36,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-05
+2026-04-05,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,171,174,3,236,00:00:30,23:55:36,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-05
+2026-04-05,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",171.5,174.5,3,2832,00:04:29,23:59:27,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-05
+2026-04-05,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",171.3,174.3,3,236,00:04:29,23:59:27,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-05
+2026-04-06,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,170.514,173.744,3.23,124,00:09:59,23:10:24,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-06
+2026-04-06,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,168.744,171.744,3,124,00:09:59,23:10:24,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-06
+2026-04-06,DOJI,Vang mieng,SJC,170.471,173.677,3.206,177,00:04:44,23:59:49,https://giavang.tv/gia-vang/doji/lich-su/2026-04-06
+2026-04-06,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,170.446,173.653,3.207,177,00:04:44,23:59:49,https://giavang.tv/gia-vang/doji/lich-su/2026-04-06
+2026-04-06,PNJ,Vang mieng,Vàng miếng SJC 999.9,170.477,173.657,3.18,176,00:04:50,23:50:07,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-06
+2026-04-06,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,169.15,172.338,3.188,176,00:04:50,23:50:07,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-06
+2026-04-06,Phu Quy,Vang mieng,Vàng miếng SJC,170.468,173.673,3.205,176,00:00:40,23:50:59,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-06
+2026-04-06,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,170.344,173.344,3,176,00:00:40,23:50:59,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-06
+2026-04-06,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",170.646,173.646,3,2124,00:04:30,23:59:30,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-06
+2026-04-06,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",170.349,173.349,3,177,00:04:30,23:59:30,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-06
+2026-04-07,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,169.754,172.754,3,137,00:20:13,23:55:16,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-07
+2026-04-07,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,168.124,171.124,3,137,00:20:13,23:55:16,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-07
+2026-04-07,DOJI,Vang mieng,SJC,169.734,172.734,3,149,00:09:47,23:59:48,https://giavang.tv/gia-vang/doji/lich-su/2026-04-07
+2026-04-07,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,169.569,172.632,3.063,149,00:09:47,23:59:48,https://giavang.tv/gia-vang/doji/lich-su/2026-04-07
+2026-04-07,PNJ,Vang mieng,Vàng miếng SJC 999.9,169.736,172.736,3,150,00:00:01,23:59:58,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-07
+2026-04-07,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,169,172,3,150,00:00:01,23:59:58,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-07
+2026-04-07,Phu Quy,Vang mieng,Vàng miếng SJC,169.554,172.742,3.188,149,00:00:48,23:55:48,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-07
+2026-04-07,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,169.344,172.344,3,149,00:00:48,23:55:48,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-07
+2026-04-07,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",169.734,172.734,3,1788,00:09:23,23:59:32,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-07
+2026-04-07,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",169.234,172.234,3,149,00:09:23,23:59:32,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-07
+2026-04-08,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,170.681,174.16,3.479,144,00:00:18,23:49:58,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-08
+2026-04-08,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,170.069,173.069,3,144,00:00:18,23:49:58,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-08
+2026-04-08,DOJI,Vang mieng,SJC,170.822,174.303,3.481,154,00:09:52,23:59:48,https://giavang.tv/gia-vang/doji/lich-su/2026-04-08
+2026-04-08,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,170.694,174.211,3.517,154,00:09:52,23:59:48,https://giavang.tv/gia-vang/doji/lich-su/2026-04-08
+2026-04-08,PNJ,Vang mieng,Vàng miếng SJC 999.9,170.943,174.412,3.469,153,00:09:59,23:49:44,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-08
+2026-04-08,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,170.646,173.931,3.285,153,00:09:59,23:49:44,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-08
+2026-04-08,Phu Quy,Vang mieng,Vàng miếng SJC,170.742,174.366,3.624,154,00:00:45,23:50:22,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-08
+2026-04-08,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,170.614,173.614,3,154,00:00:45,23:50:22,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-08
+2026-04-08,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",170.849,174.371,3.522,1848,00:09:28,23:59:30,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-08
+2026-04-08,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",170.367,173.877,3.51,154,00:09:28,23:59:30,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-08
+2026-04-09,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,169.195,172.908,3.713,174,00:00:18,23:50:14,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-09
+2026-04-09,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,169.195,172.506,3.311,174,00:00:18,23:50:14,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-09
+2026-04-09,DOJI,Vang mieng,SJC,169.253,172.832,3.579,176,00:04:43,23:59:58,https://giavang.tv/gia-vang/doji/lich-su/2026-04-09
+2026-04-09,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,169.177,172.756,3.579,176,00:04:43,23:59:58,https://giavang.tv/gia-vang/doji/lich-su/2026-04-09
+2026-04-09,PNJ,Vang mieng,Vàng miếng SJC 999.9,169.219,172.832,3.613,176,00:00:00,23:49:58,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-09
+2026-04-09,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,169,172.307,3.307,176,00:00:00,23:49:58,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-09
+2026-04-09,Phu Quy,Vang mieng,Vàng miếng SJC,169.146,172.832,3.686,176,00:00:45,23:50:41,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-09
+2026-04-09,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,169.027,172.14,3.113,176,00:00:45,23:50:41,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-09
+2026-04-09,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",169.213,172.793,3.58,2112,00:04:26,23:59:35,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-09
+2026-04-09,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",168.716,172.312,3.596,176,00:04:26,23:59:35,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-09
+2026-04-10,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,169.241,172.241,3,162,00:00:26,23:50:16,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-10
+2026-04-10,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,169.241,172.241,3,162,00:00:26,23:50:16,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-10
+2026-04-10,DOJI,Vang mieng,SJC,169.276,172.276,3,167,00:09:39,23:59:40,https://giavang.tv/gia-vang/doji/lich-su/2026-04-10
+2026-04-10,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,169.276,172.276,3,167,00:09:39,23:59:40,https://giavang.tv/gia-vang/doji/lich-su/2026-04-10
+2026-04-10,PNJ,Vang mieng,Vàng miếng SJC 999.9,169.271,172.271,3,168,00:00:09,23:59:46,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-10
+2026-04-10,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,168.764,171.764,3,168,00:00:09,23:59:46,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-10
+2026-04-10,Phu Quy,Vang mieng,Vàng miếng SJC,169.198,172.269,3.071,167,00:00:47,23:50:33,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-10
+2026-04-10,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,168.966,171.966,3,167,00:00:47,23:50:33,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-10
+2026-04-10,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",169.276,172.276,3,2004,00:09:22,23:59:23,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-10
+2026-04-10,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",168.902,171.902,3,167,00:09:22,23:59:23,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-10
+2026-04-11,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,169.49,172.49,3,243,00:00:04,23:54:57,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-11
+2026-04-11,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,169.49,172.49,3,243,00:00:04,23:54:57,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-11
+2026-04-11,DOJI,Vang mieng,SJC,169.484,172.484,3,244,00:04:43,23:59:45,https://giavang.tv/gia-vang/doji/lich-su/2026-04-11
+2026-04-11,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,169.484,172.484,3,244,00:04:43,23:59:45,https://giavang.tv/gia-vang/doji/lich-su/2026-04-11
+2026-04-11,PNJ,Vang mieng,Vàng miếng SJC 999.9,169.492,172.492,3,244,00:04:54,23:59:50,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-11
+2026-04-11,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,169.2,172.2,3,244,00:04:54,23:59:50,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-11
+2026-04-11,Phu Quy,Vang mieng,Vàng miếng SJC,169.484,172.484,3,244,00:00:19,23:55:10,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-11
+2026-04-11,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,169.284,172.284,3,244,00:00:19,23:55:10,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-11
+2026-04-11,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",169.482,172.482,3,2928,00:04:27,23:59:30,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-11
+2026-04-11,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",169.182,172.182,3,244,00:04:27,23:59:30,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-11
+2026-04-12,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,169.4,172.4,3,238,00:00:03,23:55:09,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-12
+2026-04-12,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,169.334,172.334,3,238,00:00:03,23:55:09,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-12
+2026-04-12,DOJI,Vang mieng,SJC,169.4,172.4,3,254,00:04:46,23:59:43,https://giavang.tv/gia-vang/doji/lich-su/2026-04-12
+2026-04-12,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,169.4,172.4,3,254,00:04:46,23:59:43,https://giavang.tv/gia-vang/doji/lich-su/2026-04-12
+2026-04-12,PNJ,Vang mieng,Vàng miếng SJC 999.9,169.4,172.4,3,254,00:04:57,23:59:49,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-12
+2026-04-12,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,169.2,172.2,3,254,00:04:57,23:59:49,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-12
+2026-04-12,Phu Quy,Vang mieng,Vàng miếng SJC,169.4,172.4,3,254,00:00:22,23:55:16,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-12
+2026-04-12,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,169.2,172.2,3,254,00:00:22,23:55:16,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-12
+2026-04-12,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",169.4,172.4,3,3048,00:04:28,23:59:27,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-12
+2026-04-12,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",169.1,172.1,3,254,00:04:28,23:59:27,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-12
+2026-04-13,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,168.797,171.797,3,203,00:00:03,23:54:57,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-13
+2026-04-13,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,168.731,171.731,3,203,00:00:03,23:54:57,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-13
+2026-04-13,DOJI,Vang mieng,SJC,168.83,171.83,3,256,00:04:43,23:59:37,https://giavang.tv/gia-vang/doji/lich-su/2026-04-13
+2026-04-13,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,168.83,171.83,3,256,00:04:43,23:59:37,https://giavang.tv/gia-vang/doji/lich-su/2026-04-13
+2026-04-13,PNJ,Vang mieng,Vàng miếng SJC 999.9,168.83,171.83,3,256,00:04:54,23:59:46,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-13
+2026-04-13,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,168.567,171.567,3,256,00:04:54,23:59:46,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-13
+2026-04-13,Phu Quy,Vang mieng,Vàng miếng SJC,168.83,171.83,3,256,00:00:10,23:55:14,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-13
+2026-04-13,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,168.757,171.757,3,256,00:00:10,23:55:14,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-13
+2026-04-13,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",168.827,171.827,3,3072,00:04:27,23:59:21,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-13
+2026-04-13,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",168.527,171.527,3,256,00:04:27,23:59:21,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-13
+2026-04-14,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,169.424,172.424,3,237,00:00:03,23:54:56,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-14
+2026-04-14,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,169.239,172.239,3,237,00:00:03,23:54:56,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-14
+2026-04-14,DOJI,Vang mieng,SJC,169.704,172.439,2.735,238,00:04:41,23:59:42,https://giavang.tv/gia-vang/doji/lich-su/2026-04-14
+2026-04-14,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,169.422,172.422,3,238,00:04:41,23:59:42,https://giavang.tv/gia-vang/doji/lich-su/2026-04-14
+2026-04-14,PNJ,Vang mieng,Vàng miếng SJC 999.9,169.7,172.445,2.745,238,00:04:47,23:59:47,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-14
+2026-04-14,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,169.155,172.174,3.019,238,00:04:47,23:59:47,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-14
+2026-04-14,Phu Quy,Vang mieng,Vàng miếng SJC,169.452,172.452,3,238,00:00:16,23:55:09,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-14
+2026-04-14,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,169.261,172.261,3,238,00:00:16,23:55:09,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-14
+2026-04-14,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",169.763,172.458,2.695,2856,00:04:21,23:59:27,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-14
+2026-04-14,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",169.463,172.158,2.695,238,00:04:21,23:59:27,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-14
+2026-04-15,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,170.294,173.383,3.089,254,00:00:00,23:55:12,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-15
+2026-04-15,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,170.17,173.17,3,254,00:00:00,23:55:12,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-15
+2026-04-15,DOJI,Vang mieng,SJC,170.529,173.326,2.797,253,00:04:41,23:54:46,https://giavang.tv/gia-vang/doji/lich-su/2026-04-15
+2026-04-15,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,170.319,173.319,3,253,00:04:41,23:54:46,https://giavang.tv/gia-vang/doji/lich-su/2026-04-15
+2026-04-15,PNJ,Vang mieng,Vàng miếng SJC 999.9,170.64,173.656,3.016,253,00:04:47,23:54:52,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-15
+2026-04-15,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,170.254,173.254,3,253,00:04:47,23:54:52,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-15
+2026-04-15,Phu Quy,Vang mieng,Vàng miếng SJC,170.326,173.615,3.289,253,00:00:13,23:55:26,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-15
+2026-04-15,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,170.192,173.192,3,253,00:00:13,23:55:26,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-15
+2026-04-15,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",170.607,173.621,3.014,3036,00:04:27,23:54:27,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-15
+2026-04-15,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",170.313,173.323,3.01,253,00:04:27,23:54:27,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-15
+2026-04-16,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,168.653,172.076,3.423,217,00:05:03,23:54:59,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-16
+2026-04-16,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,168.645,171.79,3.145,217,00:05:03,23:54:59,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-16
+2026-04-16,DOJI,Vang mieng,SJC,168.7,172.102,3.402,219,00:04:41,23:54:38,https://giavang.tv/gia-vang/doji/lich-su/2026-04-16
+2026-04-16,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,168.705,171.979,3.274,219,00:04:41,23:54:38,https://giavang.tv/gia-vang/doji/lich-su/2026-04-16
+2026-04-16,PNJ,Vang mieng,Vàng miếng SJC 999.9,168.823,172.412,3.589,219,00:04:47,23:54:45,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-16
+2026-04-16,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,168.835,171.899,3.064,219,00:04:47,23:54:45,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-16
+2026-04-16,Phu Quy,Vang mieng,Vàng miếng SJC,168.678,172.37,3.692,218,00:05:16,23:55:22,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-16
+2026-04-16,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,168.678,171.824,3.146,218,00:05:16,23:55:22,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-16
+2026-04-16,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",168.755,172.349,3.594,2628,00:04:27,23:54:22,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-16
+2026-04-16,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",168.37,171.964,3.594,219,00:04:27,23:54:22,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-16
+2026-04-17,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,167.547,171.047,3.5,240,00:05:00,23:55:09,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-17
+2026-04-17,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,167.463,170.555,3.092,240,00:05:00,23:55:09,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-17
+2026-04-17,DOJI,Vang mieng,SJC,167.537,171.037,3.5,246,00:04:38,23:59:42,https://giavang.tv/gia-vang/doji/lich-su/2026-04-17
+2026-04-17,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,167.537,170.733,3.196,246,00:04:38,23:59:42,https://giavang.tv/gia-vang/doji/lich-su/2026-04-17
+2026-04-17,PNJ,Vang mieng,Vàng miếng SJC 999.9,167.539,171.039,3.5,246,00:04:45,23:59:48,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-17
+2026-04-17,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,167.539,170.539,3,246,00:04:45,23:59:48,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-17
+2026-04-17,Phu Quy,Vang mieng,Vàng miếng SJC,167.449,171.04,3.591,245,00:05:14,23:55:22,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-17
+2026-04-17,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,167.449,170.54,3.091,245,00:05:14,23:55:22,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-17
+2026-04-17,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",167.541,171.041,3.5,2952,00:04:22,23:59:21,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-17
+2026-04-17,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",167.039,170.539,3.5,246,00:04:22,23:59:21,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-17
+2026-04-18,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,168.161,171.661,3.5,251,00:00:03,23:54:58,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-18
+2026-04-18,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,168.161,171.161,3,251,00:00:03,23:54:58,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-18
+2026-04-18,DOJI,Vang mieng,SJC,168.181,171.681,3.5,251,00:04:46,23:59:43,https://giavang.tv/gia-vang/doji/lich-su/2026-04-18
+2026-04-18,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,168.181,171.181,3,251,00:04:46,23:59:43,https://giavang.tv/gia-vang/doji/lich-su/2026-04-18
+2026-04-18,PNJ,Vang mieng,Vàng miếng SJC 999.9,168.187,171.687,3.5,252,00:04:58,23:59:58,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-18
+2026-04-18,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,168.187,171.187,3,252,00:04:58,23:59:58,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-18
+2026-04-18,Phu Quy,Vang mieng,Vàng miếng SJC,168.183,171.683,3.5,252,00:00:16,23:55:12,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-18
+2026-04-18,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,168.183,171.183,3,252,00:00:16,23:55:12,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-18
+2026-04-18,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",168.187,171.687,3.5,3024,00:04:27,23:59:27,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-18
+2026-04-18,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",167.687,171.187,3.5,252,00:04:27,23:59:27,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-18
+2026-04-19,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,168.5,172,3.5,221,00:00:13,23:55:12,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-19
+2026-04-19,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,168.5,171.5,3,221,00:00:13,23:55:12,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-19
+2026-04-19,DOJI,Vang mieng,SJC,168.5,172,3.5,225,00:04:44,23:54:47,https://giavang.tv/gia-vang/doji/lich-su/2026-04-19
+2026-04-19,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,168.5,171.5,3,225,00:04:44,23:54:47,https://giavang.tv/gia-vang/doji/lich-su/2026-04-19
+2026-04-19,PNJ,Vang mieng,Vàng miếng SJC 999.9,168.5,172,3.5,225,00:04:55,23:54:56,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-19
+2026-04-19,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,168.5,171.5,3,225,00:04:55,23:54:56,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-19
+2026-04-19,Phu Quy,Vang mieng,Vàng miếng SJC,168.5,172,3.5,226,00:00:30,23:55:22,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-19
+2026-04-19,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,168.5,171.5,3,226,00:00:30,23:55:22,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-19
+2026-04-19,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",168.5,172,3.5,2700,00:04:27,23:54:31,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-19
+2026-04-19,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",168,171.5,3.5,225,00:04:27,23:54:31,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-19
+2026-04-20,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,168.369,171.542,3.173,246,00:05:09,23:50:12,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-20
+2026-04-20,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,168.173,171.173,3,246,00:05:09,23:50:12,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-20
+2026-04-20,DOJI,Vang mieng,SJC,168.36,171.523,3.163,249,00:04:47,23:59:53,https://giavang.tv/gia-vang/doji/lich-su/2026-04-20
+2026-04-20,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,168.36,171.36,3,249,00:04:47,23:59:53,https://giavang.tv/gia-vang/doji/lich-su/2026-04-20
+2026-04-20,PNJ,Vang mieng,Vàng miếng SJC 999.9,168.356,171.522,3.166,248,00:04:54,23:49:58,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-20
+2026-04-20,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,168.156,171.156,3,248,00:04:54,23:49:58,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-20
+2026-04-20,Phu Quy,Vang mieng,Vàng miếng SJC,168.36,171.522,3.162,247,00:05:27,23:50:27,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-20
+2026-04-20,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,168.154,171.158,3.004,247,00:05:27,23:50:27,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-20
+2026-04-20,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",168.359,171.52,3.161,2988,00:04:27,23:59:29,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-20
+2026-04-20,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",167.864,171.025,3.161,249,00:04:27,23:59:29,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-20
+2026-04-21,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,168.242,171.04,2.798,228,00:00:22,23:55:12,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-21
+2026-04-21,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,167.915,170.915,3,228,00:00:22,23:55:12,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-21
+2026-04-21,DOJI,Vang mieng,SJC,168.273,171.034,2.761,230,00:04:51,23:54:51,https://giavang.tv/gia-vang/doji/lich-su/2026-04-21
+2026-04-21,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,168.007,171.007,3,230,00:04:51,23:54:51,https://giavang.tv/gia-vang/doji/lich-su/2026-04-21
+2026-04-21,PNJ,Vang mieng,Vàng miếng SJC 999.9,168.275,171.037,2.762,231,00:00:05,23:54:57,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-21
+2026-04-21,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,167.79,170.794,3.004,231,00:00:05,23:54:57,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-21
+2026-04-21,Phu Quy,Vang mieng,Vàng miếng SJC,168.26,171.035,2.775,231,00:00:35,23:55:32,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-21
+2026-04-21,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,167.879,170.879,3,231,00:00:35,23:55:32,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-21
+2026-04-21,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",168.278,171.028,2.75,2760,00:04:32,23:54:33,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-21
+2026-04-21,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",167.941,170.691,2.75,230,00:04:32,23:54:33,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-21
+2026-04-22,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,167.717,170.217,2.5,230,00:05:10,23:54:59,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-22
+2026-04-22,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,167.217,170.217,3,230,00:05:10,23:54:59,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-22
+2026-04-22,DOJI,Vang mieng,SJC,167.698,170.198,2.5,235,00:04:46,23:59:43,https://giavang.tv/gia-vang/doji/lich-su/2026-04-22
+2026-04-22,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,167.2,170.2,3,235,00:04:46,23:59:43,https://giavang.tv/gia-vang/doji/lich-su/2026-04-22
+2026-04-22,PNJ,Vang mieng,Vàng miếng SJC 999.9,167.699,170.199,2.5,235,00:04:52,23:59:49,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-22
+2026-04-22,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,166.933,169.933,3,235,00:04:52,23:59:49,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-22
+2026-04-22,Phu Quy,Vang mieng,Vàng miếng SJC,167.7,170.2,2.5,234,00:05:32,23:55:13,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-22
+2026-04-22,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,167.194,170.194,3,234,00:05:32,23:55:13,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-22
+2026-04-22,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",167.696,170.196,2.5,2808,00:04:29,23:59:27,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-22
+2026-04-22,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",167.5,170,2.5,234,00:04:29,23:59:27,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-22
+2026-04-23,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,167.049,169.549,2.5,204,00:00:04,23:55:07,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-23
+2026-04-23,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,166.549,169.549,3,204,00:00:04,23:55:07,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-23
+2026-04-23,DOJI,Vang mieng,SJC,166.992,169.492,2.5,241,00:04:43,23:59:31,https://giavang.tv/gia-vang/doji/lich-su/2026-04-23
+2026-04-23,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,166.492,169.492,3,241,00:04:43,23:59:31,https://giavang.tv/gia-vang/doji/lich-su/2026-04-23
+2026-04-23,PNJ,Vang mieng,Vàng miếng SJC 999.9,166.992,169.492,2.5,241,00:04:53,23:59:44,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-23
+2026-04-23,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,166.256,169.256,3,241,00:04:53,23:59:44,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-23
+2026-04-23,Phu Quy,Vang mieng,Vàng miếng SJC,166.999,169.499,2.5,241,00:00:20,23:55:22,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-23
+2026-04-23,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,166.499,169.499,3,241,00:00:20,23:55:22,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-23
+2026-04-23,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",167.048,169.548,2.5,2400,00:04:27,20:04:27,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-23
+2026-04-23,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",166.848,169.348,2.5,200,00:04:27,20:04:27,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-23
+2026-04-24,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,166.42,168.92,2.5,127,00:05:16,23:54:54,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-24
+2026-04-24,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,165.92,168.92,3,127,00:05:16,23:54:54,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-24
+2026-04-24,DOJI,Vang mieng,SJC,166.181,168.681,2.5,288,00:04:37,23:59:36,https://giavang.tv/gia-vang/doji/lich-su/2026-04-24
+2026-04-24,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,165.681,168.681,3,288,00:04:37,23:59:36,https://giavang.tv/gia-vang/doji/lich-su/2026-04-24
+2026-04-24,PNJ,Vang mieng,Vàng miếng SJC 999.9,166.186,168.688,2.502,288,00:04:45,23:59:42,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-24
+2026-04-24,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,165.58,168.58,3,288,00:04:45,23:59:42,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-24
+2026-04-24,Phu Quy,Vang mieng,Vàng miếng SJC,166.398,168.898,2.5,288,00:00:15,23:55:07,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-24
+2026-04-24,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,165.898,168.898,3,288,00:00:15,23:55:07,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-24
+2026-04-24,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",165.767,168.267,2.5,288,08:09:28,23:59:22,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-24
+2026-04-24,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",165.25,167.75,2.5,24,08:09:28,23:59:22,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-24
+2026-04-25,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,166.2,168.754,2.554,108,00:04:54,23:55:06,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-25
+2026-04-25,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,165.754,168.754,3,108,00:04:54,23:55:06,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-25
+2026-04-25,DOJI,Vang mieng,SJC,165.971,168.471,2.5,258,00:04:36,23:54:38,https://giavang.tv/gia-vang/doji/lich-su/2026-04-25
+2026-04-25,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,165.471,168.471,3,258,00:04:36,23:54:38,https://giavang.tv/gia-vang/doji/lich-su/2026-04-25
+2026-04-25,PNJ,Vang mieng,Vàng miếng SJC 999.9,165.962,168.462,2.5,258,00:04:41,23:54:46,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-25
+2026-04-25,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,165.462,168.462,3,258,00:04:41,23:54:46,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-25
+2026-04-25,Phu Quy,Vang mieng,Vàng miếng SJC,166.26,168.76,2.5,259,00:00:11,23:55:30,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-25
+2026-04-25,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,165.76,168.76,3,259,00:00:11,23:55:30,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-25
+2026-04-25,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",166.031,168.531,2.5,2785,00:04:22,23:54:22,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-25
+2026-04-25,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",165.529,168.029,2.5,233,00:04:22,23:54:22,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-25
+2026-04-26,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,166.2,168.8,2.6,159,00:45:10,23:55:02,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-26
+2026-04-26,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,165.8,168.8,3,159,00:45:10,23:55:02,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-26
+2026-04-26,DOJI,Vang mieng,SJC,166.3,168.8,2.5,267,00:04:37,23:59:41,https://giavang.tv/gia-vang/doji/lich-su/2026-04-26
+2026-04-26,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,165.8,168.8,3,267,00:04:37,23:59:41,https://giavang.tv/gia-vang/doji/lich-su/2026-04-26
+2026-04-26,PNJ,Vang mieng,Vàng miếng SJC 999.9,166.3,168.8,2.5,267,00:04:43,23:59:51,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-26
+2026-04-26,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,165.8,168.8,3,267,00:04:43,23:59:51,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-26
+2026-04-26,Phu Quy,Vang mieng,Vàng miếng SJC,166.3,168.8,2.5,266,00:05:13,23:55:14,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-26
+2026-04-26,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,165.8,168.8,3,266,00:05:13,23:55:14,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-26
+2026-04-26,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",166.3,168.8,2.5,3024,00:04:22,23:59:22,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-26
+2026-04-26,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",165.8,168.3,2.5,252,00:04:22,23:59:22,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-26
+2026-04-27,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,166.264,168.8,2.536,266,00:00:11,23:59:42,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-27
+2026-04-27,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,165.8,168.8,3,266,00:00:11,23:59:42,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-27
+2026-04-27,DOJI,Vang mieng,SJC,166.3,168.8,2.5,277,00:04:40,23:59:22,https://giavang.tv/gia-vang/doji/lich-su/2026-04-27
+2026-04-27,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,165.8,168.8,3,277,00:04:40,23:59:22,https://giavang.tv/gia-vang/doji/lich-su/2026-04-27
+2026-04-27,PNJ,Vang mieng,Vàng miếng SJC 999.9,166.3,168.8,2.5,277,00:04:54,23:59:28,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-27
+2026-04-27,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,165.8,168.8,3,277,00:04:54,23:59:28,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-27
+2026-04-27,Phu Quy,Vang mieng,Vàng miếng SJC,166.3,168.8,2.5,278,00:00:18,23:59:55,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-27
+2026-04-27,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,165.8,168.8,3,278,00:00:18,23:59:55,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-27
+2026-04-27,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",166.3,168.8,2.5,2100,00:04:22,17:09:22,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-27
+2026-04-27,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",165.8,168.3,2.5,175,00:04:22,17:09:22,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-27
+2026-04-28,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,165.629,168.328,2.699,166,00:04:42,23:09:54,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-28
+2026-04-28,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,165.313,168.313,3,166,00:04:42,23:09:54,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-28
+2026-04-28,DOJI,Vang mieng,SJC,165.346,168.115,2.769,284,00:04:22,23:59:22,https://giavang.tv/gia-vang/doji/lich-su/2026-04-28
+2026-04-28,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,165.115,168.115,3,284,00:04:22,23:59:22,https://giavang.tv/gia-vang/doji/lich-su/2026-04-28
+2026-04-28,PNJ,Vang mieng,Vàng miếng SJC 999.9,165.333,168.11,2.777,284,00:04:28,23:59:29,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-28
+2026-04-28,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,165.091,168.091,3,284,00:04:28,23:59:29,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-28
+2026-04-28,Phu Quy,Vang mieng,Vàng miếng SJC,165.382,168.113,2.731,283,00:04:55,23:55:00,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-28
+2026-04-28,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,164.873,167.873,3,283,00:04:55,23:55:00,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-28
+2026-04-29,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,163.535,166.535,3,202,00:24:53,23:35:11,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-29
+2026-04-29,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,163.535,166.535,3,202,00:24:53,23:35:11,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-29
+2026-04-29,DOJI,Vang mieng,SJC,163.576,166.576,3,268,00:04:22,23:54:43,https://giavang.tv/gia-vang/doji/lich-su/2026-04-29
+2026-04-29,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,163.282,166.282,3,268,00:04:22,23:54:43,https://giavang.tv/gia-vang/doji/lich-su/2026-04-29
+2026-04-29,PNJ,Vang mieng,Vàng miếng SJC 999.9,163.588,166.588,3,268,00:04:29,23:54:51,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-29
+2026-04-29,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,163.311,166.311,3,268,00:04:29,23:54:51,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-29
+2026-04-29,Phu Quy,Vang mieng,Vàng miếng SJC,163.58,166.58,3,269,00:00:00,23:55:34,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-29
+2026-04-29,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,163.076,166.076,3,269,00:00:00,23:55:34,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-29
+2026-04-29,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",163,166,3,912,15:04:22,23:54:22,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-29
+2026-04-29,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",162.5,165.5,3,76,15:04:22,23:54:22,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-29
+2026-04-30,Bao Tin Minh Chau,Vang mieng,Vàng Miếng SJC 999.9,163,166,3,82,00:15:11,23:33:12,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-30
+2026-04-30,Bao Tin Minh Chau,Vang nhan,Nhẫn Tròn Trơn 999.9,163,166,3,82,00:15:11,23:33:12,https://giavang.tv/gia-vang/btmc/lich-su/2026-04-30
+2026-04-30,DOJI,Vang mieng,SJC,163,166,3,165,00:04:43,23:45:36,https://giavang.tv/gia-vang/doji/lich-su/2026-04-30
+2026-04-30,DOJI,Vang nhan,Nhẫn Tròn 9999 Hưng Thịnh Vượng,162.5,165.5,3,164,00:04:43,23:45:36,https://giavang.tv/gia-vang/doji/lich-su/2026-04-30
+2026-04-30,PNJ,Vang mieng,Vàng miếng SJC 999.9,163,166,3,165,00:04:51,23:45:55,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-30
+2026-04-30,PNJ,Vang nhan,Nhẫn Trơn PNJ 999.9,162.6,165.6,3,165,00:04:51,23:45:55,https://giavang.tv/gia-vang/pnj/lich-su/2026-04-30
+2026-04-30,Phu Quy,Vang mieng,Vàng miếng SJC,163,166,3,165,00:05:27,23:47:03,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-30
+2026-04-30,Phu Quy,Vang nhan,Nhẫn tròn Phú Quý 999.9,162.5,165.5,3,165,00:05:27,23:47:03,https://giavang.tv/gia-vang/phuquy/lich-su/2026-04-30
+2026-04-30,SJC,Vang mieng,"Vàng SJC 1L, 10L, 1KG",163,166,3,1932,00:04:22,23:59:23,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-30
+2026-04-30,SJC,Vang nhan,"Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ",162.5,165.5,3,161,00:04:22,23:59:23,https://giavang.tv/gia-vang/sjc/lich-su/2026-04-30
